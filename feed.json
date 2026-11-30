@@ -4288,5 +4288,2384 @@
     ]
    }
   ]
+ },
+ {
+  "id": "on-nganh-thoi-trang",
+  "name": "Ngành · Thời trang",
+  "category": "Tổng hợp ngành",
+  "fields": [
+   {
+    "key": "headline",
+    "label": "Tiêu đề chính",
+    "type": "text",
+    "default_value": "THỜI TRANG"
+   },
+   {
+    "key": "subheadline",
+    "label": "Dịch vụ / mặt hàng",
+    "type": "text",
+    "default_value": "FASHION STORE"
+   },
+   {
+    "key": "promoBadge",
+    "label": "Giá / khuyến mãi",
+    "type": "text",
+    "default_value": "GIẢM 50%"
+   },
+   {
+    "key": "footerContact",
+    "label": "Địa chỉ / SĐT",
+    "type": "text",
+    "default_value": "Cửa hàng ABC - HOTLINE 0909.xxx.xxx"
+   },
+   {
+    "key": "primary",
+    "type": "mocolor",
+    "default_value": "#FFFFFF"
+   },
+   {
+    "key": "secondary",
+    "type": "mocolor",
+    "default_value": "#FFC83D"
+   },
+   {
+    "key": "accent",
+    "type": "mocolor",
+    "default_value": "#FFC83D"
+   },
+   {
+    "key": "bg_color",
+    "type": "mocolor",
+    "default_value": "#1A1030"
+   },
+   {
+    "key": "speed",
+    "type": "mo",
+    "default_value": 1
+   },
+   {
+    "key": "density",
+    "type": "mo",
+    "default_value": 1
+   },
+   {
+    "key": "glow",
+    "type": "mo",
+    "default_value": 1
+   },
+   {
+    "key": "stroke",
+    "type": "mo",
+    "default_value": 1
+   }
+  ],
+  "layers": [
+   {
+    "type": "motion",
+    "plate": false,
+    "footScene": true,
+    "bg": "goldBokeh",
+    "particle": "dust",
+    "border": "thinDouble",
+    "layout": "centerStack",
+    "kinetic": "riseFade",
+    "subKinetic": "trackingIn",
+    "accent": "none",
+    "textFx": "cleanBright",
+    "subFx": "cleanBright",
+    "promoShape": "pill",
+    "badge": "HOT",
+    "icon": "hanger",
+    "font": "Be Vietnam Pro",
+    "font2": "Montserrat",
+    "ms": 10000,
+    "timing": {
+     "headline": [
+      0,
+      0.35
+     ],
+     "subheadline": [
+      0,
+      0.35
+     ],
+     "promoBadge": [
+      0.35,
+      0.6
+     ]
+    },
+    "layoutData": {
+     "headline": [
+      0.05,
+      0.12,
+      0.9,
+      0.34
+     ],
+     "subheadline": [
+      0.08,
+      0.5,
+      0.84,
+      0.13
+     ],
+     "promoBadge": [
+      0.12,
+      0.2,
+      0.76,
+      0.4
+     ],
+     "tall": {
+      "subheadline": [
+       0.1,
+       0.1,
+       0.8,
+       0.07
+      ],
+      "headline": [
+       0.08,
+       0.2,
+       0.84,
+       0.3
+      ],
+      "promoBadge": [
+       0.2,
+       0.6,
+       0.6,
+       0.14
+      ]
+     },
+     "wide": {
+      "subheadline": [
+       0.03,
+       0.09,
+       0.94,
+       0.16
+      ],
+      "headline": [
+       0.03,
+       0.26,
+       0.66,
+       0.52
+      ],
+      "promoBadge": [
+       0.71,
+       0.3,
+       0.26,
+       0.44
+      ]
+     }
+    },
+    "bgData": {
+     "colors": [
+      "#3A1430",
+      "#14081C"
+     ],
+     "mode": "radial",
+     "speed": 1
+    },
+    "sprites": [
+     {
+      "place": "bottom",
+      "anim": "bob",
+      "size": 0.19,
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-1 -1 26 26\"><path fill=\"#FFFFFF\" fill-rule=\"evenodd\" d=\"M12 3a3 3 0 0 1 3 3h-2a1 1 0 1 0-2 0c0 1 1 1 2 2v1l9 7v3H2v-3l9-7V8c-1-.5-1-1-1-2a2 2 0 0 1 2-3zM12 11l-7 6h14z\"/></svg>"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "on-nganh-gym",
+  "name": "Ngành · Gym · Fitness",
+  "category": "Tổng hợp ngành",
+  "fields": [
+   {
+    "key": "headline",
+    "label": "Tiêu đề chính",
+    "type": "text",
+    "default_value": "GYM FITNESS"
+   },
+   {
+    "key": "subheadline",
+    "label": "Dịch vụ / mặt hàng",
+    "type": "text",
+    "default_value": "KHOẺ ĐẸP MỖI NGÀY"
+   },
+   {
+    "key": "promoBadge",
+    "label": "Giá / khuyến mãi",
+    "type": "text",
+    "default_value": "TẬP THỬ FREE"
+   },
+   {
+    "key": "footerContact",
+    "label": "Địa chỉ / SĐT",
+    "type": "text",
+    "default_value": "Cửa hàng ABC - HOTLINE 0909.xxx.xxx"
+   },
+   {
+    "key": "primary",
+    "type": "mocolor",
+    "default_value": "#FFFFFF"
+   },
+   {
+    "key": "secondary",
+    "type": "mocolor",
+    "default_value": "#FFC83D"
+   },
+   {
+    "key": "accent",
+    "type": "mocolor",
+    "default_value": "#FFC83D"
+   },
+   {
+    "key": "bg_color",
+    "type": "mocolor",
+    "default_value": "#1A1030"
+   },
+   {
+    "key": "speed",
+    "type": "mo",
+    "default_value": 1
+   },
+   {
+    "key": "density",
+    "type": "mo",
+    "default_value": 1
+   },
+   {
+    "key": "glow",
+    "type": "mo",
+    "default_value": 1
+   },
+   {
+    "key": "stroke",
+    "type": "mo",
+    "default_value": 1
+   }
+  ],
+  "layers": [
+   {
+    "type": "motion",
+    "plate": false,
+    "footScene": true,
+    "bg": "goldBokeh",
+    "particle": "dust",
+    "border": "thinDouble",
+    "layout": "centerStack",
+    "kinetic": "riseFade",
+    "subKinetic": "trackingIn",
+    "accent": "none",
+    "textFx": "cleanBright",
+    "subFx": "cleanBright",
+    "promoShape": "pill",
+    "badge": "HOT",
+    "icon": "dumbbell",
+    "font": "Be Vietnam Pro",
+    "font2": "Montserrat",
+    "ms": 10000,
+    "timing": {
+     "headline": [
+      0,
+      0.35
+     ],
+     "subheadline": [
+      0,
+      0.35
+     ],
+     "promoBadge": [
+      0.35,
+      0.6
+     ]
+    },
+    "layoutData": {
+     "headline": [
+      0.05,
+      0.12,
+      0.9,
+      0.34
+     ],
+     "subheadline": [
+      0.08,
+      0.5,
+      0.84,
+      0.13
+     ],
+     "promoBadge": [
+      0.12,
+      0.2,
+      0.76,
+      0.4
+     ],
+     "tall": {
+      "subheadline": [
+       0.1,
+       0.1,
+       0.8,
+       0.07
+      ],
+      "headline": [
+       0.08,
+       0.2,
+       0.84,
+       0.3
+      ],
+      "promoBadge": [
+       0.2,
+       0.6,
+       0.6,
+       0.14
+      ]
+     },
+     "wide": {
+      "subheadline": [
+       0.03,
+       0.09,
+       0.94,
+       0.16
+      ],
+      "headline": [
+       0.03,
+       0.26,
+       0.66,
+       0.52
+      ],
+      "promoBadge": [
+       0.71,
+       0.3,
+       0.26,
+       0.44
+      ]
+     }
+    },
+    "bgData": {
+     "colors": [
+      "#0E3036",
+      "#07141C"
+     ],
+     "mode": "radial",
+     "speed": 1
+    },
+    "sprites": [
+     {
+      "place": "bottom",
+      "anim": "bob",
+      "size": 0.19,
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-1 -1 26 26\"><path fill=\"#FFFFFF\" fill-rule=\"evenodd\" d=\"M2 9h2v6H2zM5 6h3v12H5zM9 11h6v2H9zM16 6h3v12h-3zM20 9h2v6h-2z\"/></svg>"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "on-nganh-spa",
+  "name": "Ngành · Spa",
+  "category": "Tổng hợp ngành",
+  "fields": [
+   {
+    "key": "headline",
+    "label": "Tiêu đề chính",
+    "type": "text",
+    "default_value": "SPA"
+   },
+   {
+    "key": "subheadline",
+    "label": "Dịch vụ / mặt hàng",
+    "type": "text",
+    "default_value": "THƯ GIÃN • LÀM ĐẸP"
+   },
+   {
+    "key": "promoBadge",
+    "label": "Giá / khuyến mãi",
+    "type": "text",
+    "default_value": "GIẢM 30%"
+   },
+   {
+    "key": "footerContact",
+    "label": "Địa chỉ / SĐT",
+    "type": "text",
+    "default_value": "Cửa hàng ABC - HOTLINE 0909.xxx.xxx"
+   },
+   {
+    "key": "primary",
+    "type": "mocolor",
+    "default_value": "#FFFFFF"
+   },
+   {
+    "key": "secondary",
+    "type": "mocolor",
+    "default_value": "#FFC83D"
+   },
+   {
+    "key": "accent",
+    "type": "mocolor",
+    "default_value": "#FFC83D"
+   },
+   {
+    "key": "bg_color",
+    "type": "mocolor",
+    "default_value": "#1A1030"
+   },
+   {
+    "key": "speed",
+    "type": "mo",
+    "default_value": 1
+   },
+   {
+    "key": "density",
+    "type": "mo",
+    "default_value": 1
+   },
+   {
+    "key": "glow",
+    "type": "mo",
+    "default_value": 1
+   },
+   {
+    "key": "stroke",
+    "type": "mo",
+    "default_value": 1
+   }
+  ],
+  "layers": [
+   {
+    "type": "motion",
+    "plate": false,
+    "footScene": true,
+    "bg": "goldBokeh",
+    "particle": "dust",
+    "border": "thinDouble",
+    "layout": "centerStack",
+    "kinetic": "riseFade",
+    "subKinetic": "trackingIn",
+    "accent": "none",
+    "textFx": "cleanBright",
+    "subFx": "cleanBright",
+    "promoShape": "pill",
+    "badge": "HOT",
+    "icon": "lotus",
+    "font": "Be Vietnam Pro",
+    "font2": "Montserrat",
+    "ms": 10000,
+    "timing": {
+     "headline": [
+      0,
+      0.35
+     ],
+     "subheadline": [
+      0,
+      0.35
+     ],
+     "promoBadge": [
+      0.35,
+      0.6
+     ]
+    },
+    "layoutData": {
+     "headline": [
+      0.05,
+      0.12,
+      0.9,
+      0.34
+     ],
+     "subheadline": [
+      0.08,
+      0.5,
+      0.84,
+      0.13
+     ],
+     "promoBadge": [
+      0.12,
+      0.2,
+      0.76,
+      0.4
+     ],
+     "tall": {
+      "subheadline": [
+       0.1,
+       0.1,
+       0.8,
+       0.07
+      ],
+      "headline": [
+       0.08,
+       0.2,
+       0.84,
+       0.3
+      ],
+      "promoBadge": [
+       0.2,
+       0.6,
+       0.6,
+       0.14
+      ]
+     },
+     "wide": {
+      "subheadline": [
+       0.03,
+       0.09,
+       0.94,
+       0.16
+      ],
+      "headline": [
+       0.03,
+       0.26,
+       0.66,
+       0.52
+      ],
+      "promoBadge": [
+       0.71,
+       0.3,
+       0.26,
+       0.44
+      ]
+     }
+    },
+    "bgData": {
+     "colors": [
+      "#3A1438",
+      "#160A1E"
+     ],
+     "mode": "radial",
+     "speed": 1
+    },
+    "sprites": [
+     {
+      "place": "bottom",
+      "anim": "bob",
+      "size": 0.19,
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-1 -1 26 26\"><path fill=\"#FFFFFF\" fill-rule=\"evenodd\" d=\"M12 4c2 3 3 6 0 12-3-6-2-9 0-12zM5 8c3 1 5 4 6 9-4-1-6-4-6-9zM19 8c0 5-2 8-6 9 1-5 3-8 6-9zM2 14c3 0 6 2 8 5-4 1-7-1-8-5zM22 14c-1 4-4 6-8 5 2-3 5-5 8-5z\"/></svg>"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "on-nganh-salon",
+  "name": "Ngành · Salon tóc",
+  "category": "Tổng hợp ngành",
+  "fields": [
+   {
+    "key": "headline",
+    "label": "Tiêu đề chính",
+    "type": "text",
+    "default_value": "SALON TÓC"
+   },
+   {
+    "key": "subheadline",
+    "label": "Dịch vụ / mặt hàng",
+    "type": "text",
+    "default_value": "CẮT • UỐN • NHUỘM"
+   },
+   {
+    "key": "promoBadge",
+    "label": "Giá / khuyến mãi",
+    "type": "text",
+    "default_value": "GIẢM 20%"
+   },
+   {
+    "key": "footerContact",
+    "label": "Địa chỉ / SĐT",
+    "type": "text",
+    "default_value": "Cửa hàng ABC - HOTLINE 0909.xxx.xxx"
+   },
+   {
+    "key": "primary",
+    "type": "mocolor",
+    "default_value": "#FFFFFF"
+   },
+   {
+    "key": "secondary",
+    "type": "mocolor",
+    "default_value": "#FFC83D"
+   },
+   {
+    "key": "accent",
+    "type": "mocolor",
+    "default_value": "#FFC83D"
+   },
+   {
+    "key": "bg_color",
+    "type": "mocolor",
+    "default_value": "#1A1030"
+   },
+   {
+    "key": "speed",
+    "type": "mo",
+    "default_value": 1
+   },
+   {
+    "key": "density",
+    "type": "mo",
+    "default_value": 1
+   },
+   {
+    "key": "glow",
+    "type": "mo",
+    "default_value": 1
+   },
+   {
+    "key": "stroke",
+    "type": "mo",
+    "default_value": 1
+   }
+  ],
+  "layers": [
+   {
+    "type": "motion",
+    "plate": false,
+    "footScene": true,
+    "bg": "goldBokeh",
+    "particle": "dust",
+    "border": "thinDouble",
+    "layout": "centerStack",
+    "kinetic": "riseFade",
+    "subKinetic": "trackingIn",
+    "accent": "none",
+    "textFx": "cleanBright",
+    "subFx": "cleanBright",
+    "promoShape": "pill",
+    "badge": "HOT",
+    "icon": "scissors",
+    "font": "Be Vietnam Pro",
+    "font2": "Montserrat",
+    "ms": 10000,
+    "timing": {
+     "headline": [
+      0,
+      0.35
+     ],
+     "subheadline": [
+      0,
+      0.35
+     ],
+     "promoBadge": [
+      0.35,
+      0.6
+     ]
+    },
+    "layoutData": {
+     "headline": [
+      0.05,
+      0.12,
+      0.9,
+      0.34
+     ],
+     "subheadline": [
+      0.08,
+      0.5,
+      0.84,
+      0.13
+     ],
+     "promoBadge": [
+      0.12,
+      0.2,
+      0.76,
+      0.4
+     ],
+     "tall": {
+      "subheadline": [
+       0.1,
+       0.1,
+       0.8,
+       0.07
+      ],
+      "headline": [
+       0.08,
+       0.2,
+       0.84,
+       0.3
+      ],
+      "promoBadge": [
+       0.2,
+       0.6,
+       0.6,
+       0.14
+      ]
+     },
+     "wide": {
+      "subheadline": [
+       0.03,
+       0.09,
+       0.94,
+       0.16
+      ],
+      "headline": [
+       0.03,
+       0.26,
+       0.66,
+       0.52
+      ],
+      "promoBadge": [
+       0.71,
+       0.3,
+       0.26,
+       0.44
+      ]
+     }
+    },
+    "bgData": {
+     "colors": [
+      "#1A2244",
+      "#0A0E1E"
+     ],
+     "mode": "radial",
+     "speed": 1
+    },
+    "sprites": [
+     {
+      "place": "bottom",
+      "anim": "bob",
+      "size": 0.19,
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-1 -1 26 26\"><path fill=\"#FFFFFF\" fill-rule=\"evenodd\" d=\"M6 3a3 3 0 1 1 0 6 3 3 0 0 1 0-6zM6 15a3 3 0 1 1 0 6 3 3 0 0 1 0-6zM9 9L21 19h-3L8 11zM9 15L21 5h-3L8 13z\"/></svg>"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "on-nganh-nail",
+  "name": "Ngành · Nail",
+  "category": "Tổng hợp ngành",
+  "fields": [
+   {
+    "key": "headline",
+    "label": "Tiêu đề chính",
+    "type": "text",
+    "default_value": "NAIL"
+   },
+   {
+    "key": "subheadline",
+    "label": "Dịch vụ / mặt hàng",
+    "type": "text",
+    "default_value": "SƠN GEL • ĐẮP MÓNG"
+   },
+   {
+    "key": "promoBadge",
+    "label": "Giá / khuyến mãi",
+    "type": "text",
+    "default_value": "GIẢM 20%"
+   },
+   {
+    "key": "footerContact",
+    "label": "Địa chỉ / SĐT",
+    "type": "text",
+    "default_value": "Cửa hàng ABC - HOTLINE 0909.xxx.xxx"
+   },
+   {
+    "key": "primary",
+    "type": "mocolor",
+    "default_value": "#FFFFFF"
+   },
+   {
+    "key": "secondary",
+    "type": "mocolor",
+    "default_value": "#FFC83D"
+   },
+   {
+    "key": "accent",
+    "type": "mocolor",
+    "default_value": "#FFC83D"
+   },
+   {
+    "key": "bg_color",
+    "type": "mocolor",
+    "default_value": "#1A1030"
+   },
+   {
+    "key": "speed",
+    "type": "mo",
+    "default_value": 1
+   },
+   {
+    "key": "density",
+    "type": "mo",
+    "default_value": 1
+   },
+   {
+    "key": "glow",
+    "type": "mo",
+    "default_value": 1
+   },
+   {
+    "key": "stroke",
+    "type": "mo",
+    "default_value": 1
+   }
+  ],
+  "layers": [
+   {
+    "type": "motion",
+    "plate": false,
+    "footScene": true,
+    "bg": "goldBokeh",
+    "particle": "dust",
+    "border": "thinDouble",
+    "layout": "centerStack",
+    "kinetic": "riseFade",
+    "subKinetic": "trackingIn",
+    "accent": "none",
+    "textFx": "cleanBright",
+    "subFx": "cleanBright",
+    "promoShape": "pill",
+    "badge": "HOT",
+    "icon": "flower",
+    "font": "Be Vietnam Pro",
+    "font2": "Montserrat",
+    "ms": 10000,
+    "timing": {
+     "headline": [
+      0,
+      0.35
+     ],
+     "subheadline": [
+      0,
+      0.35
+     ],
+     "promoBadge": [
+      0.35,
+      0.6
+     ]
+    },
+    "layoutData": {
+     "headline": [
+      0.05,
+      0.12,
+      0.9,
+      0.34
+     ],
+     "subheadline": [
+      0.08,
+      0.5,
+      0.84,
+      0.13
+     ],
+     "promoBadge": [
+      0.12,
+      0.2,
+      0.76,
+      0.4
+     ],
+     "tall": {
+      "subheadline": [
+       0.1,
+       0.1,
+       0.8,
+       0.07
+      ],
+      "headline": [
+       0.08,
+       0.2,
+       0.84,
+       0.3
+      ],
+      "promoBadge": [
+       0.2,
+       0.6,
+       0.6,
+       0.14
+      ]
+     },
+     "wide": {
+      "subheadline": [
+       0.03,
+       0.09,
+       0.94,
+       0.16
+      ],
+      "headline": [
+       0.03,
+       0.26,
+       0.66,
+       0.52
+      ],
+      "promoBadge": [
+       0.71,
+       0.3,
+       0.26,
+       0.44
+      ]
+     }
+    },
+    "bgData": {
+     "colors": [
+      "#3E1630",
+      "#180A16"
+     ],
+     "mode": "radial",
+     "speed": 1
+    },
+    "sprites": [
+     {
+      "place": "bottom",
+      "anim": "bob",
+      "size": 0.19,
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-1 -1 26 26\"><path fill=\"#FFFFFF\" fill-rule=\"evenodd\" d=\"M12 2a3.500 3.500 0 0 1 3 5.500A3.500 3.500 0 1 1 16 14a3.500 3.500 0 1 1-8 0A3.500 3.500 0 1 1 9 7.500 3.500 3.500 0 0 1 12 2zM12 9a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM11 16h2v6h-2z\"/></svg>"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "on-nganh-my-pham",
+  "name": "Ngành · Mỹ phẩm",
+  "category": "Tổng hợp ngành",
+  "fields": [
+   {
+    "key": "headline",
+    "label": "Tiêu đề chính",
+    "type": "text",
+    "default_value": "MỸ PHẨM"
+   },
+   {
+    "key": "subheadline",
+    "label": "Dịch vụ / mặt hàng",
+    "type": "text",
+    "default_value": "CHÍNH HÃNG 100%"
+   },
+   {
+    "key": "promoBadge",
+    "label": "Giá / khuyến mãi",
+    "type": "text",
+    "default_value": "GIẢM 40%"
+   },
+   {
+    "key": "footerContact",
+    "label": "Địa chỉ / SĐT",
+    "type": "text",
+    "default_value": "Cửa hàng ABC - HOTLINE 0909.xxx.xxx"
+   },
+   {
+    "key": "primary",
+    "type": "mocolor",
+    "default_value": "#FFFFFF"
+   },
+   {
+    "key": "secondary",
+    "type": "mocolor",
+    "default_value": "#FFC83D"
+   },
+   {
+    "key": "accent",
+    "type": "mocolor",
+    "default_value": "#FFC83D"
+   },
+   {
+    "key": "bg_color",
+    "type": "mocolor",
+    "default_value": "#1A1030"
+   },
+   {
+    "key": "speed",
+    "type": "mo",
+    "default_value": 1
+   },
+   {
+    "key": "density",
+    "type": "mo",
+    "default_value": 1
+   },
+   {
+    "key": "glow",
+    "type": "mo",
+    "default_value": 1
+   },
+   {
+    "key": "stroke",
+    "type": "mo",
+    "default_value": 1
+   }
+  ],
+  "layers": [
+   {
+    "type": "motion",
+    "plate": false,
+    "footScene": true,
+    "bg": "goldBokeh",
+    "particle": "dust",
+    "border": "thinDouble",
+    "layout": "centerStack",
+    "kinetic": "riseFade",
+    "subKinetic": "trackingIn",
+    "accent": "none",
+    "textFx": "cleanBright",
+    "subFx": "cleanBright",
+    "promoShape": "pill",
+    "badge": "HOT",
+    "icon": "heart",
+    "font": "Be Vietnam Pro",
+    "font2": "Montserrat",
+    "ms": 10000,
+    "timing": {
+     "headline": [
+      0,
+      0.35
+     ],
+     "subheadline": [
+      0,
+      0.35
+     ],
+     "promoBadge": [
+      0.35,
+      0.6
+     ]
+    },
+    "layoutData": {
+     "headline": [
+      0.05,
+      0.12,
+      0.9,
+      0.34
+     ],
+     "subheadline": [
+      0.08,
+      0.5,
+      0.84,
+      0.13
+     ],
+     "promoBadge": [
+      0.12,
+      0.2,
+      0.76,
+      0.4
+     ],
+     "tall": {
+      "subheadline": [
+       0.1,
+       0.1,
+       0.8,
+       0.07
+      ],
+      "headline": [
+       0.08,
+       0.2,
+       0.84,
+       0.3
+      ],
+      "promoBadge": [
+       0.2,
+       0.6,
+       0.6,
+       0.14
+      ]
+     },
+     "wide": {
+      "subheadline": [
+       0.03,
+       0.09,
+       0.94,
+       0.16
+      ],
+      "headline": [
+       0.03,
+       0.26,
+       0.66,
+       0.52
+      ],
+      "promoBadge": [
+       0.71,
+       0.3,
+       0.26,
+       0.44
+      ]
+     }
+    },
+    "bgData": {
+     "colors": [
+      "#40142A",
+      "#1A0812"
+     ],
+     "mode": "radial",
+     "speed": 1
+    },
+    "sprites": [
+     {
+      "place": "bottom",
+      "anim": "bob",
+      "size": 0.19,
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-1 -1 26 26\"><path fill=\"#FFFFFF\" fill-rule=\"evenodd\" d=\"M12 21C5 15 2 12 2 8a5 5 0 0 1 10-1 5 5 0 0 1 10 1c0 4-3 7-10 13z\"/></svg>"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "on-nganh-nha-hang",
+  "name": "Ngành · Nhà hàng",
+  "category": "Tổng hợp ngành",
+  "fields": [
+   {
+    "key": "headline",
+    "label": "Tiêu đề chính",
+    "type": "text",
+    "default_value": "NHÀ HÀNG"
+   },
+   {
+    "key": "subheadline",
+    "label": "Dịch vụ / mặt hàng",
+    "type": "text",
+    "default_value": "MÓN NGON MỖI NGÀY"
+   },
+   {
+    "key": "promoBadge",
+    "label": "Giá / khuyến mãi",
+    "type": "text",
+    "default_value": "GIẢM 15%"
+   },
+   {
+    "key": "footerContact",
+    "label": "Địa chỉ / SĐT",
+    "type": "text",
+    "default_value": "Cửa hàng ABC - HOTLINE 0909.xxx.xxx"
+   },
+   {
+    "key": "primary",
+    "type": "mocolor",
+    "default_value": "#FFFFFF"
+   },
+   {
+    "key": "secondary",
+    "type": "mocolor",
+    "default_value": "#FFC83D"
+   },
+   {
+    "key": "accent",
+    "type": "mocolor",
+    "default_value": "#FFC83D"
+   },
+   {
+    "key": "bg_color",
+    "type": "mocolor",
+    "default_value": "#1A1030"
+   },
+   {
+    "key": "speed",
+    "type": "mo",
+    "default_value": 1
+   },
+   {
+    "key": "density",
+    "type": "mo",
+    "default_value": 1
+   },
+   {
+    "key": "glow",
+    "type": "mo",
+    "default_value": 1
+   },
+   {
+    "key": "stroke",
+    "type": "mo",
+    "default_value": 1
+   }
+  ],
+  "layers": [
+   {
+    "type": "motion",
+    "plate": false,
+    "footScene": true,
+    "bg": "goldBokeh",
+    "particle": "dust",
+    "border": "thinDouble",
+    "layout": "centerStack",
+    "kinetic": "riseFade",
+    "subKinetic": "trackingIn",
+    "accent": "none",
+    "textFx": "cleanBright",
+    "subFx": "cleanBright",
+    "promoShape": "pill",
+    "badge": "HOT",
+    "icon": "bowl",
+    "font": "Be Vietnam Pro",
+    "font2": "Montserrat",
+    "ms": 10000,
+    "timing": {
+     "headline": [
+      0,
+      0.35
+     ],
+     "subheadline": [
+      0,
+      0.35
+     ],
+     "promoBadge": [
+      0.35,
+      0.6
+     ]
+    },
+    "layoutData": {
+     "headline": [
+      0.05,
+      0.12,
+      0.9,
+      0.34
+     ],
+     "subheadline": [
+      0.08,
+      0.5,
+      0.84,
+      0.13
+     ],
+     "promoBadge": [
+      0.12,
+      0.2,
+      0.76,
+      0.4
+     ],
+     "tall": {
+      "subheadline": [
+       0.1,
+       0.1,
+       0.8,
+       0.07
+      ],
+      "headline": [
+       0.08,
+       0.2,
+       0.84,
+       0.3
+      ],
+      "promoBadge": [
+       0.2,
+       0.6,
+       0.6,
+       0.14
+      ]
+     },
+     "wide": {
+      "subheadline": [
+       0.03,
+       0.09,
+       0.94,
+       0.16
+      ],
+      "headline": [
+       0.03,
+       0.26,
+       0.66,
+       0.52
+      ],
+      "promoBadge": [
+       0.71,
+       0.3,
+       0.26,
+       0.44
+      ]
+     }
+    },
+    "bgData": {
+     "colors": [
+      "#3A1A0C",
+      "#180A04"
+     ],
+     "mode": "radial",
+     "speed": 1
+    },
+    "sprites": [
+     {
+      "place": "bottom",
+      "anim": "bob",
+      "size": 0.19,
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-1 -1 26 26\"><path fill=\"#FFFFFF\" fill-rule=\"evenodd\" d=\"M2 11h20a10 10 0 0 1-6 9v2H8v-2a10 10 0 0 1-6-9zM8 2h2v7H8zM13 2h2v7h-2z\"/></svg>"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "on-nganh-quan-an",
+  "name": "Ngành · Quán ăn",
+  "category": "Tổng hợp ngành",
+  "fields": [
+   {
+    "key": "headline",
+    "label": "Tiêu đề chính",
+    "type": "text",
+    "default_value": "QUÁN ĂN"
+   },
+   {
+    "key": "subheadline",
+    "label": "Dịch vụ / mặt hàng",
+    "type": "text",
+    "default_value": "NGON • RẺ • SẠCH"
+   },
+   {
+    "key": "promoBadge",
+    "label": "Giá / khuyến mãi",
+    "type": "text",
+    "default_value": "CHỈ 35K"
+   },
+   {
+    "key": "footerContact",
+    "label": "Địa chỉ / SĐT",
+    "type": "text",
+    "default_value": "Cửa hàng ABC - HOTLINE 0909.xxx.xxx"
+   },
+   {
+    "key": "primary",
+    "type": "mocolor",
+    "default_value": "#FFFFFF"
+   },
+   {
+    "key": "secondary",
+    "type": "mocolor",
+    "default_value": "#FFC83D"
+   },
+   {
+    "key": "accent",
+    "type": "mocolor",
+    "default_value": "#FFC83D"
+   },
+   {
+    "key": "bg_color",
+    "type": "mocolor",
+    "default_value": "#1A1030"
+   },
+   {
+    "key": "speed",
+    "type": "mo",
+    "default_value": 1
+   },
+   {
+    "key": "density",
+    "type": "mo",
+    "default_value": 1
+   },
+   {
+    "key": "glow",
+    "type": "mo",
+    "default_value": 1
+   },
+   {
+    "key": "stroke",
+    "type": "mo",
+    "default_value": 1
+   }
+  ],
+  "layers": [
+   {
+    "type": "motion",
+    "plate": false,
+    "footScene": true,
+    "bg": "goldBokeh",
+    "particle": "dust",
+    "border": "thinDouble",
+    "layout": "centerStack",
+    "kinetic": "riseFade",
+    "subKinetic": "trackingIn",
+    "accent": "none",
+    "textFx": "cleanBright",
+    "subFx": "cleanBright",
+    "promoShape": "pill",
+    "badge": "HOT",
+    "icon": "burger",
+    "font": "Be Vietnam Pro",
+    "font2": "Montserrat",
+    "ms": 10000,
+    "timing": {
+     "headline": [
+      0,
+      0.35
+     ],
+     "subheadline": [
+      0,
+      0.35
+     ],
+     "promoBadge": [
+      0.35,
+      0.6
+     ]
+    },
+    "layoutData": {
+     "headline": [
+      0.05,
+      0.12,
+      0.9,
+      0.34
+     ],
+     "subheadline": [
+      0.08,
+      0.5,
+      0.84,
+      0.13
+     ],
+     "promoBadge": [
+      0.12,
+      0.2,
+      0.76,
+      0.4
+     ],
+     "tall": {
+      "subheadline": [
+       0.1,
+       0.1,
+       0.8,
+       0.07
+      ],
+      "headline": [
+       0.08,
+       0.2,
+       0.84,
+       0.3
+      ],
+      "promoBadge": [
+       0.2,
+       0.6,
+       0.6,
+       0.14
+      ]
+     },
+     "wide": {
+      "subheadline": [
+       0.03,
+       0.09,
+       0.94,
+       0.16
+      ],
+      "headline": [
+       0.03,
+       0.26,
+       0.66,
+       0.52
+      ],
+      "promoBadge": [
+       0.71,
+       0.3,
+       0.26,
+       0.44
+      ]
+     }
+    },
+    "bgData": {
+     "colors": [
+      "#3A200A",
+      "#170C04"
+     ],
+     "mode": "radial",
+     "speed": 1
+    },
+    "sprites": [
+     {
+      "place": "bottom",
+      "anim": "bob",
+      "size": 0.19,
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-1 -1 26 26\"><path fill=\"#FFFFFF\" fill-rule=\"evenodd\" d=\"M3 10c0-4 4-7 9-7s9 3 9 7zM2 12h20v2H2zM3 16h18v2a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3z\"/></svg>"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "on-nganh-ca-phe",
+  "name": "Ngành · Cà phê",
+  "category": "Tổng hợp ngành",
+  "fields": [
+   {
+    "key": "headline",
+    "label": "Tiêu đề chính",
+    "type": "text",
+    "default_value": "CÀ PHÊ"
+   },
+   {
+    "key": "subheadline",
+    "label": "Dịch vụ / mặt hàng",
+    "type": "text",
+    "default_value": "THƠM NGON • MÁT LẠNH"
+   },
+   {
+    "key": "promoBadge",
+    "label": "Giá / khuyến mãi",
+    "type": "text",
+    "default_value": "MUA 1 TẶNG 1"
+   },
+   {
+    "key": "footerContact",
+    "label": "Địa chỉ / SĐT",
+    "type": "text",
+    "default_value": "Cửa hàng ABC - HOTLINE 0909.xxx.xxx"
+   },
+   {
+    "key": "primary",
+    "type": "mocolor",
+    "default_value": "#FFFFFF"
+   },
+   {
+    "key": "secondary",
+    "type": "mocolor",
+    "default_value": "#FFC83D"
+   },
+   {
+    "key": "accent",
+    "type": "mocolor",
+    "default_value": "#FFC83D"
+   },
+   {
+    "key": "bg_color",
+    "type": "mocolor",
+    "default_value": "#1A1030"
+   },
+   {
+    "key": "speed",
+    "type": "mo",
+    "default_value": 1
+   },
+   {
+    "key": "density",
+    "type": "mo",
+    "default_value": 1
+   },
+   {
+    "key": "glow",
+    "type": "mo",
+    "default_value": 1
+   },
+   {
+    "key": "stroke",
+    "type": "mo",
+    "default_value": 1
+   }
+  ],
+  "layers": [
+   {
+    "type": "motion",
+    "plate": false,
+    "footScene": true,
+    "bg": "goldBokeh",
+    "particle": "dust",
+    "border": "thinDouble",
+    "layout": "centerStack",
+    "kinetic": "riseFade",
+    "subKinetic": "trackingIn",
+    "accent": "none",
+    "textFx": "cleanBright",
+    "subFx": "cleanBright",
+    "promoShape": "pill",
+    "badge": "HOT",
+    "icon": "cup",
+    "font": "Be Vietnam Pro",
+    "font2": "Montserrat",
+    "ms": 10000,
+    "timing": {
+     "headline": [
+      0,
+      0.35
+     ],
+     "subheadline": [
+      0,
+      0.35
+     ],
+     "promoBadge": [
+      0.35,
+      0.6
+     ]
+    },
+    "layoutData": {
+     "headline": [
+      0.05,
+      0.12,
+      0.9,
+      0.34
+     ],
+     "subheadline": [
+      0.08,
+      0.5,
+      0.84,
+      0.13
+     ],
+     "promoBadge": [
+      0.12,
+      0.2,
+      0.76,
+      0.4
+     ],
+     "tall": {
+      "subheadline": [
+       0.1,
+       0.1,
+       0.8,
+       0.07
+      ],
+      "headline": [
+       0.08,
+       0.2,
+       0.84,
+       0.3
+      ],
+      "promoBadge": [
+       0.2,
+       0.6,
+       0.6,
+       0.14
+      ]
+     },
+     "wide": {
+      "subheadline": [
+       0.03,
+       0.09,
+       0.94,
+       0.16
+      ],
+      "headline": [
+       0.03,
+       0.26,
+       0.66,
+       0.52
+      ],
+      "promoBadge": [
+       0.71,
+       0.3,
+       0.26,
+       0.44
+      ]
+     }
+    },
+    "bgData": {
+     "colors": [
+      "#2E1C12",
+      "#120A06"
+     ],
+     "mode": "radial",
+     "speed": 1
+    },
+    "sprites": [
+     {
+      "place": "bottom",
+      "anim": "bob",
+      "size": 0.19,
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-1 -1 26 26\"><path fill=\"#FFFFFF\" fill-rule=\"evenodd\" d=\"M4 6h13v7a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM17 8h2a3 3 0 0 1 0 6h-2v-2h2a1 1 0 0 0 0-2h-2zM3 20h15v2H3z\"/></svg>"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "on-nganh-tra-sua",
+  "name": "Ngành · Trà sữa",
+  "category": "Tổng hợp ngành",
+  "fields": [
+   {
+    "key": "headline",
+    "label": "Tiêu đề chính",
+    "type": "text",
+    "default_value": "TRÀ SỮA"
+   },
+   {
+    "key": "subheadline",
+    "label": "Dịch vụ / mặt hàng",
+    "type": "text",
+    "default_value": "TRÂN CHÂU ĐƯỜNG ĐEN"
+   },
+   {
+    "key": "promoBadge",
+    "label": "Giá / khuyến mãi",
+    "type": "text",
+    "default_value": "MUA 2 TẶNG 1"
+   },
+   {
+    "key": "footerContact",
+    "label": "Địa chỉ / SĐT",
+    "type": "text",
+    "default_value": "Cửa hàng ABC - HOTLINE 0909.xxx.xxx"
+   },
+   {
+    "key": "primary",
+    "type": "mocolor",
+    "default_value": "#FFFFFF"
+   },
+   {
+    "key": "secondary",
+    "type": "mocolor",
+    "default_value": "#FFC83D"
+   },
+   {
+    "key": "accent",
+    "type": "mocolor",
+    "default_value": "#FFC83D"
+   },
+   {
+    "key": "bg_color",
+    "type": "mocolor",
+    "default_value": "#1A1030"
+   },
+   {
+    "key": "speed",
+    "type": "mo",
+    "default_value": 1
+   },
+   {
+    "key": "density",
+    "type": "mo",
+    "default_value": 1
+   },
+   {
+    "key": "glow",
+    "type": "mo",
+    "default_value": 1
+   },
+   {
+    "key": "stroke",
+    "type": "mo",
+    "default_value": 1
+   }
+  ],
+  "layers": [
+   {
+    "type": "motion",
+    "plate": false,
+    "footScene": true,
+    "bg": "goldBokeh",
+    "particle": "dust",
+    "border": "thinDouble",
+    "layout": "centerStack",
+    "kinetic": "riseFade",
+    "subKinetic": "trackingIn",
+    "accent": "none",
+    "textFx": "cleanBright",
+    "subFx": "cleanBright",
+    "promoShape": "pill",
+    "badge": "HOT",
+    "icon": "cup",
+    "font": "Be Vietnam Pro",
+    "font2": "Montserrat",
+    "ms": 10000,
+    "timing": {
+     "headline": [
+      0,
+      0.35
+     ],
+     "subheadline": [
+      0,
+      0.35
+     ],
+     "promoBadge": [
+      0.35,
+      0.6
+     ]
+    },
+    "layoutData": {
+     "headline": [
+      0.05,
+      0.12,
+      0.9,
+      0.34
+     ],
+     "subheadline": [
+      0.08,
+      0.5,
+      0.84,
+      0.13
+     ],
+     "promoBadge": [
+      0.12,
+      0.2,
+      0.76,
+      0.4
+     ],
+     "tall": {
+      "subheadline": [
+       0.1,
+       0.1,
+       0.8,
+       0.07
+      ],
+      "headline": [
+       0.08,
+       0.2,
+       0.84,
+       0.3
+      ],
+      "promoBadge": [
+       0.2,
+       0.6,
+       0.6,
+       0.14
+      ]
+     },
+     "wide": {
+      "subheadline": [
+       0.03,
+       0.09,
+       0.94,
+       0.16
+      ],
+      "headline": [
+       0.03,
+       0.26,
+       0.66,
+       0.52
+      ],
+      "promoBadge": [
+       0.71,
+       0.3,
+       0.26,
+       0.44
+      ]
+     }
+    },
+    "bgData": {
+     "colors": [
+      "#16301E",
+      "#08140C"
+     ],
+     "mode": "radial",
+     "speed": 1
+    },
+    "sprites": [
+     {
+      "place": "bottom",
+      "anim": "bob",
+      "size": 0.19,
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-1 -1 26 26\"><path fill=\"#FFFFFF\" fill-rule=\"evenodd\" d=\"M4 6h13v7a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM17 8h2a3 3 0 0 1 0 6h-2v-2h2a1 1 0 0 0 0-2h-2zM3 20h15v2H3z\"/></svg>"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "on-nganh-dien-thoai",
+  "name": "Ngành · Điện thoại",
+  "category": "Tổng hợp ngành",
+  "fields": [
+   {
+    "key": "headline",
+    "label": "Tiêu đề chính",
+    "type": "text",
+    "default_value": "ĐIỆN THOẠI"
+   },
+   {
+    "key": "subheadline",
+    "label": "Dịch vụ / mặt hàng",
+    "type": "text",
+    "default_value": "CHÍNH HÃNG • TRẢ GÓP 0%"
+   },
+   {
+    "key": "promoBadge",
+    "label": "Giá / khuyến mãi",
+    "type": "text",
+    "default_value": "GIẢM 2 TRIỆU"
+   },
+   {
+    "key": "footerContact",
+    "label": "Địa chỉ / SĐT",
+    "type": "text",
+    "default_value": "Cửa hàng ABC - HOTLINE 0909.xxx.xxx"
+   },
+   {
+    "key": "primary",
+    "type": "mocolor",
+    "default_value": "#FFFFFF"
+   },
+   {
+    "key": "secondary",
+    "type": "mocolor",
+    "default_value": "#FFC83D"
+   },
+   {
+    "key": "accent",
+    "type": "mocolor",
+    "default_value": "#FFC83D"
+   },
+   {
+    "key": "bg_color",
+    "type": "mocolor",
+    "default_value": "#1A1030"
+   },
+   {
+    "key": "speed",
+    "type": "mo",
+    "default_value": 1
+   },
+   {
+    "key": "density",
+    "type": "mo",
+    "default_value": 1
+   },
+   {
+    "key": "glow",
+    "type": "mo",
+    "default_value": 1
+   },
+   {
+    "key": "stroke",
+    "type": "mo",
+    "default_value": 1
+   }
+  ],
+  "layers": [
+   {
+    "type": "motion",
+    "plate": false,
+    "footScene": true,
+    "bg": "goldBokeh",
+    "particle": "dust",
+    "border": "thinDouble",
+    "layout": "centerStack",
+    "kinetic": "riseFade",
+    "subKinetic": "trackingIn",
+    "accent": "none",
+    "textFx": "cleanBright",
+    "subFx": "cleanBright",
+    "promoShape": "pill",
+    "badge": "HOT",
+    "icon": "phone",
+    "font": "Be Vietnam Pro",
+    "font2": "Montserrat",
+    "ms": 10000,
+    "timing": {
+     "headline": [
+      0,
+      0.35
+     ],
+     "subheadline": [
+      0,
+      0.35
+     ],
+     "promoBadge": [
+      0.35,
+      0.6
+     ]
+    },
+    "layoutData": {
+     "headline": [
+      0.05,
+      0.12,
+      0.9,
+      0.34
+     ],
+     "subheadline": [
+      0.08,
+      0.5,
+      0.84,
+      0.13
+     ],
+     "promoBadge": [
+      0.12,
+      0.2,
+      0.76,
+      0.4
+     ],
+     "tall": {
+      "subheadline": [
+       0.1,
+       0.1,
+       0.8,
+       0.07
+      ],
+      "headline": [
+       0.08,
+       0.2,
+       0.84,
+       0.3
+      ],
+      "promoBadge": [
+       0.2,
+       0.6,
+       0.6,
+       0.14
+      ]
+     },
+     "wide": {
+      "subheadline": [
+       0.03,
+       0.09,
+       0.94,
+       0.16
+      ],
+      "headline": [
+       0.03,
+       0.26,
+       0.66,
+       0.52
+      ],
+      "promoBadge": [
+       0.71,
+       0.3,
+       0.26,
+       0.44
+      ]
+     }
+    },
+    "bgData": {
+     "colors": [
+      "#10223E",
+      "#060C1A"
+     ],
+     "mode": "radial",
+     "speed": 1
+    },
+    "sprites": [
+     {
+      "place": "bottom",
+      "anim": "bob",
+      "size": 0.19,
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-1 -1 26 26\"><path fill=\"#FFFFFF\" fill-rule=\"evenodd\" d=\"M7 1h10a2 2 0 0 1 2 2v18a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2zM7 4v15h10V4zM12 20a1 1 0 1 0 0 2 1 1 0 0 0 0-2z\"/></svg>"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "on-nganh-khai-truong",
+  "name": "Ngành · Khai trương",
+  "category": "Tổng hợp ngành",
+  "fields": [
+   {
+    "key": "headline",
+    "label": "Tiêu đề chính",
+    "type": "text",
+    "default_value": "KHAI TRƯƠNG"
+   },
+   {
+    "key": "subheadline",
+    "label": "Dịch vụ / mặt hàng",
+    "type": "text",
+    "default_value": "HỒNG PHÁT • ĐẠI CÁT"
+   },
+   {
+    "key": "promoBadge",
+    "label": "Giá / khuyến mãi",
+    "type": "text",
+    "default_value": "GIẢM 50%"
+   },
+   {
+    "key": "footerContact",
+    "label": "Địa chỉ / SĐT",
+    "type": "text",
+    "default_value": "Cửa hàng ABC - HOTLINE 0909.xxx.xxx"
+   },
+   {
+    "key": "primary",
+    "type": "mocolor",
+    "default_value": "#FFFFFF"
+   },
+   {
+    "key": "secondary",
+    "type": "mocolor",
+    "default_value": "#FFC83D"
+   },
+   {
+    "key": "accent",
+    "type": "mocolor",
+    "default_value": "#FFC83D"
+   },
+   {
+    "key": "bg_color",
+    "type": "mocolor",
+    "default_value": "#1A1030"
+   },
+   {
+    "key": "speed",
+    "type": "mo",
+    "default_value": 1
+   },
+   {
+    "key": "density",
+    "type": "mo",
+    "default_value": 1
+   },
+   {
+    "key": "glow",
+    "type": "mo",
+    "default_value": 1
+   },
+   {
+    "key": "stroke",
+    "type": "mo",
+    "default_value": 1
+   }
+  ],
+  "layers": [
+   {
+    "type": "motion",
+    "plate": false,
+    "footScene": true,
+    "bg": "goldBokeh",
+    "particle": "dust",
+    "border": "thinDouble",
+    "layout": "centerStack",
+    "kinetic": "riseFade",
+    "subKinetic": "trackingIn",
+    "accent": "none",
+    "textFx": "cleanBright",
+    "subFx": "cleanBright",
+    "promoShape": "pill",
+    "badge": "HOT",
+    "icon": "star",
+    "font": "Be Vietnam Pro",
+    "font2": "Montserrat",
+    "ms": 10000,
+    "timing": {
+     "headline": [
+      0,
+      0.35
+     ],
+     "subheadline": [
+      0,
+      0.35
+     ],
+     "promoBadge": [
+      0.35,
+      0.6
+     ]
+    },
+    "layoutData": {
+     "headline": [
+      0.05,
+      0.12,
+      0.9,
+      0.34
+     ],
+     "subheadline": [
+      0.08,
+      0.5,
+      0.84,
+      0.13
+     ],
+     "promoBadge": [
+      0.12,
+      0.2,
+      0.76,
+      0.4
+     ],
+     "tall": {
+      "subheadline": [
+       0.1,
+       0.1,
+       0.8,
+       0.07
+      ],
+      "headline": [
+       0.08,
+       0.2,
+       0.84,
+       0.3
+      ],
+      "promoBadge": [
+       0.2,
+       0.6,
+       0.6,
+       0.14
+      ]
+     },
+     "wide": {
+      "subheadline": [
+       0.03,
+       0.09,
+       0.94,
+       0.16
+      ],
+      "headline": [
+       0.03,
+       0.26,
+       0.66,
+       0.52
+      ],
+      "promoBadge": [
+       0.71,
+       0.3,
+       0.26,
+       0.44
+      ]
+     }
+    },
+    "bgData": {
+     "colors": [
+      "#401010",
+      "#1A0606"
+     ],
+     "mode": "radial",
+     "speed": 1
+    },
+    "sprites": [
+     {
+      "place": "bottom",
+      "anim": "bob",
+      "size": 0.19,
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-1 -1 26 26\"><path fill=\"#FFFFFF\" fill-rule=\"evenodd\" d=\"M12 2l3 7 7 .6-5.300 4.700 1.600 7.200L12 17.700 5.700 21.500l1.600-7.200L2 9.600 9 9z\"/></svg>"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "on-nganh-khuyen-mai",
+  "name": "Ngành · Khuyến mãi",
+  "category": "Tổng hợp ngành",
+  "fields": [
+   {
+    "key": "headline",
+    "label": "Tiêu đề chính",
+    "type": "text",
+    "default_value": "SIÊU SALE"
+   },
+   {
+    "key": "subheadline",
+    "label": "Dịch vụ / mặt hàng",
+    "type": "text",
+    "default_value": "DUY NHẤT HÔM NAY"
+   },
+   {
+    "key": "promoBadge",
+    "label": "Giá / khuyến mãi",
+    "type": "text",
+    "default_value": "-70%"
+   },
+   {
+    "key": "footerContact",
+    "label": "Địa chỉ / SĐT",
+    "type": "text",
+    "default_value": "Cửa hàng ABC - HOTLINE 0909.xxx.xxx"
+   },
+   {
+    "key": "primary",
+    "type": "mocolor",
+    "default_value": "#FFFFFF"
+   },
+   {
+    "key": "secondary",
+    "type": "mocolor",
+    "default_value": "#FFC83D"
+   },
+   {
+    "key": "accent",
+    "type": "mocolor",
+    "default_value": "#FFC83D"
+   },
+   {
+    "key": "bg_color",
+    "type": "mocolor",
+    "default_value": "#1A1030"
+   },
+   {
+    "key": "speed",
+    "type": "mo",
+    "default_value": 1
+   },
+   {
+    "key": "density",
+    "type": "mo",
+    "default_value": 1
+   },
+   {
+    "key": "glow",
+    "type": "mo",
+    "default_value": 1
+   },
+   {
+    "key": "stroke",
+    "type": "mo",
+    "default_value": 1
+   }
+  ],
+  "layers": [
+   {
+    "type": "motion",
+    "plate": false,
+    "footScene": true,
+    "bg": "goldBokeh",
+    "particle": "dust",
+    "border": "thinDouble",
+    "layout": "centerStack",
+    "kinetic": "riseFade",
+    "subKinetic": "trackingIn",
+    "accent": "none",
+    "textFx": "cleanBright",
+    "subFx": "cleanBright",
+    "promoShape": "pill",
+    "badge": "HOT",
+    "icon": "percent",
+    "font": "Be Vietnam Pro",
+    "font2": "Montserrat",
+    "ms": 10000,
+    "timing": {
+     "headline": [
+      0,
+      0.35
+     ],
+     "subheadline": [
+      0,
+      0.35
+     ],
+     "promoBadge": [
+      0.35,
+      0.6
+     ]
+    },
+    "layoutData": {
+     "headline": [
+      0.05,
+      0.12,
+      0.9,
+      0.34
+     ],
+     "subheadline": [
+      0.08,
+      0.5,
+      0.84,
+      0.13
+     ],
+     "promoBadge": [
+      0.12,
+      0.2,
+      0.76,
+      0.4
+     ],
+     "tall": {
+      "subheadline": [
+       0.1,
+       0.1,
+       0.8,
+       0.07
+      ],
+      "headline": [
+       0.08,
+       0.2,
+       0.84,
+       0.3
+      ],
+      "promoBadge": [
+       0.2,
+       0.6,
+       0.6,
+       0.14
+      ]
+     },
+     "wide": {
+      "subheadline": [
+       0.03,
+       0.09,
+       0.94,
+       0.16
+      ],
+      "headline": [
+       0.03,
+       0.26,
+       0.66,
+       0.52
+      ],
+      "promoBadge": [
+       0.71,
+       0.3,
+       0.26,
+       0.44
+      ]
+     }
+    },
+    "bgData": {
+     "colors": [
+      "#3A0E22",
+      "#14060C"
+     ],
+     "mode": "radial",
+     "speed": 1
+    },
+    "sprites": [
+     {
+      "place": "bottom",
+      "anim": "bob",
+      "size": 0.19,
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-1 -1 26 26\"><path fill=\"#FFFFFF\" fill-rule=\"evenodd\" d=\"M7 3a4 4 0 1 1 0 8 4 4 0 0 1 0-8zM17 13a4 4 0 1 1 0 8 4 4 0 0 1 0-8zM18 3h3L6 21H3z\"/></svg>"
+     }
+    ]
+   }
+  ]
  }
 ]
